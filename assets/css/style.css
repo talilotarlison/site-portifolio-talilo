@@ -137,7 +137,6 @@ header::before {
 	background-size: cover;
 	background-attachment: fixed;
 	background-position: 50% -50px;
-	filter: blur(3px);
 	z-index: -1;
 }
 
@@ -169,7 +168,7 @@ header::before {
 }
 
 .scrollDown:hover {
-	color: rgba(255, 255, 255, 0.4);
+	color: #e66f69 !important;
 	transition: 0.4s ease all;
 }
 
@@ -771,7 +770,30 @@ small {
 	border-radius: 5px;
 }
 
+/* efeito de movimentar as habilidades */
+.testimonila-block .linguagem-box {
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+}
 
+.testimonila-block .linguagem {
+    display: inline-block;
+    padding-right: 50px; /* Ajuste o espaçamento entre os itens */
+    font-size: 18px; /* Tamanho da fonte (ajuste conforme necessário) */
+    font-weight: bold;
+    color: #ffffff65; /* Cor do texto (ajuste conforme necessário) */
+    animation: mover 10s linear infinite; /* Animação movendo o texto */
+}
+
+@keyframes mover {
+    0% {
+        transform: translateX(100%); /* Começa fora da tela à direita */
+    }
+    100% {
+        transform: translateX(-100%); /* Termina fora da tela à esquerda */
+    }
+}
 
 
 /* ///////////////////////////////////////////////////////////////////// 
