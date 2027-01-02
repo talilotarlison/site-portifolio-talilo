@@ -753,6 +753,185 @@ small {
 	width: 150px !important;
 }
 
+/* Modern visual adjustments */
+:root {
+	--accent: #e66f69;
+	--accent-dark: #ca5751;
+	--ink: #17171a;
+	--surface: #f7f7f8;
+}
+
+body {
+	background: #fff;
+}
+
+#navigation {
+	background: rgba(17, 17, 17, 0.96);
+	box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+header::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background: linear-gradient(135deg, rgba(10, 10, 12, 0.82), rgba(10, 10, 12, 0.35));
+}
+
+.nome-title {
+	letter-spacing: -1px;
+	text-shadow: 0 12px 35px rgba(0, 0, 0, 0.28);
+}
+
+.contato-btn,
+.instagram {
+	transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.contato-btn:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 14px 28px rgba(230, 111, 105, 0.28);
+}
+
+.block_title {
+	letter-spacing: 2px;
+	position: relative;
+}
+
+.block_title::after {
+	content: "";
+	display: block;
+	width: 54px;
+	height: 3px;
+	margin: 16px auto 0;
+	background: var(--accent);
+	border-radius: 999px;
+}
+
+.service-wrap {
+	max-width: 260px;
+	margin: 0 auto;
+	padding: 22px 12px;
+	border: 1px solid #ececef;
+	border-radius: 20px;
+	background: #fff;
+	box-shadow: 0 12px 35px rgba(22, 22, 26, 0.08);
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-wrap:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 18px 45px rgba(22, 22, 26, 0.13);
+}
+
+.portifolio {
+	border: 0 !important;
+	margin: 0 !important;
+	border-radius: 14px;
+	box-shadow: 0 14px 38px rgba(22, 22, 26, 0.12);
+	overflow: hidden;
+}
+
+.portifolio figcaption {
+	border-radius: 0 0 14px 14px;
+}
+
+.big.button {
+	border-radius: 999px;
+	transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.big.button:hover {
+	transform: translateY(-3px);
+}
+
+#about {
+	position: relative;
+	background-attachment: fixed;
+}
+
+#about::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(12, 12, 15, 0.72);
+}
+
+#about .container {
+	position: relative;
+}
+
+.testimonila-block {
+	max-width: 760px;
+	margin: 0 auto;
+	padding: 38px;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 24px;
+	background: rgba(12, 12, 15, 0.48);
+	box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+	backdrop-filter: blur(8px);
+}
+
+.profile-details {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+.profile-details strong,
+.profile-details small,
+.profile-details p {
+	display: block;
+	width: 100%;
+}
+
+.profile-details .github-profile {
+	display: inline-flex;
+	width: auto;
+	margin: 6px auto 0;
+}
+
+.github-profile {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 16px auto 28px;
+	padding: 10px 16px;
+	border: 1px solid rgba(255, 255, 255, 0.22);
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.08);
+	color: #fff;
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.github-profile:hover {
+	background: var(--accent);
+	border-color: var(--accent);
+	color: #fff;
+	transform: translateY(-2px);
+}
+
+.testimonila-block p {
+	max-width: 680px;
+}
+
+.linguagem-box {
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.form-control {
+	border-radius: 10px;
+}
+
+.btn.medium {
+	border-radius: 999px;
+	padding: 10px 28px;
+}
+
 /*barra de rolagem lateral personalizada*/
 
 ::-webkit-scrollbar {
